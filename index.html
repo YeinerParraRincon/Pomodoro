@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro - Boss Edition</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap');
+    
+    body {
+      font-family: 'Quicksand', sans-serif;
+    }
+    
+    #timer {
+      text-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      animation: pulse 2s ease-in-out infinite;
+    }
+    
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    .float {
+      animation: float 3s ease-in-out infinite;
+    }
+    
+    .button-cute {
+      transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    
+    .button-cute:hover {
+      transform: translateY(-3px) scale(1.05);
+      box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+    }
+    
+    .button-cute:active {
+      transform: translateY(0px) scale(0.98);
+    }
+    
+    .gradient-bg {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+    
+    .tomato {
+      font-size: 5rem;
+      filter: drop-shadow(0 10px 20px rgba(0,0,0,0.2));
+    }
+  </style>
+</head>
+<body id="body" class="gradient-bg min-h-screen">
+
+<div id="colorDiv" class="min-h-screen flex flex-col items-center justify-center gradient-bg text-white p-6">
+
+  <div class="float tomato mb-4">🍅</div>
+
+  <h1 id="titulo" class="text-4xl font-bold mb-8 text-center tracking-wide">
+    ✨ Pomodoro Timer ✨
+  </h1>
+  
+   <h3 id="descansoSubTitulo" class="text-4xl font-bold mb-8 text-center tracking-wide hidden">
+    ✨ Es hora de decansar ✨
+  </h3>
+  
+
+  <div class="bg-white/20 backdrop-blur-lg rounded-3xl p-12 mb-8 shadow-2xl">
+    <div id="timer" class="text-7xl font-bold text-center">
+      25:00
+    </div>
+  </div>
+
+  <div class="flex gap-3 mb-8 flex-wrap justify-center">
+    <button id="pomodoroBtn" class="button-cute px-6 py-3 bg-gradient-to-r from-pink-400 to-pink-500 rounded-full font-bold text-white">
+      🍅 Pomodoro
+    </button>
+
+    <button id="shortBtn" class="button-cute px-6 py-3 bg-gradient-to-r from-blue-400 to-blue-500 rounded-full font-bold text-white">
+      ☕ Short Break
+    </button>
+
+    <button id="longBtn" class="button-cute px-6 py-3 bg-gradient-to-r from-green-400 to-green-500 rounded-full font-bold text-white">
+      🌟 Long Break
+    </button>
+  </div>
+
+  <div class="flex gap-4 flex-wrap justify-center">
+    <button id="startBtn" class="button-cute px-8 py-4 bg-gradient-to-r from-emerald-400 to-emerald-500 rounded-full font-bold text-white text-lg">
+      ▶️ Start
+    </button>
+
+    <button id="pauseBtn" class="button-cute px-8 py-4 bg-gradient-to-r from-amber-400 to-amber-500 rounded-full font-bold text-white text-lg">
+      ⏸️ Pause
+    </button>
+
+    <button id="resetBtn" class="button-cute px-8 py-4 bg-gradient-to-r from-gray-400 to-gray-500 rounded-full font-bold text-white text-lg">
+      🔄 Reset
+    </button>
+  </div>
+
+  <div class="mt-12 text-center opacity-80">
+    <p class="text-sm">¡Trabaja con enfoque, descansa con alegría! 💪✨</p>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
