@@ -2,7 +2,7 @@
 
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
 Temporizador Pomodoro hecho con HTML, CSS y JavaScript puro. Gestiona tu tiempo de estudio o trabajo con tres modos de temporizador, controles completos y contador de sesiones.
 
@@ -26,9 +26,8 @@ Temporizador Pomodoro hecho con HTML, CSS y JavaScript puro. Gestiona tu tiempo 
 
 ## 📁 Estructura del proyecto
 ```
-pomodoro-timer/
-├── index.html       # Estructura principal
-├── style.css        # Estilos y diseño
+Pomodoro/
+├── index.html       # Estructura y estilos (Tailwind)
 └── js/
     └── app.js       # Lógica del temporizador y los modos
 ```
@@ -39,7 +38,7 @@ pomodoro-timer/
 
 1. Clona el repositorio:
 ```bash
-git clone https://github.com/YeinerParraRincon/pomodoro-timer.git
+git clone https://github.com/YeinerParraRincon/Pomodoro.git
 ```
 
 2. Abre el archivo `index.html` directamente en tu navegador.
@@ -65,7 +64,7 @@ git clone https://github.com/YeinerParraRincon/pomodoro-timer.git
 | Tecnología | Uso |
 |------------|-----|
 | HTML5 | Estructura de la página |
-| CSS3 | Diseño, modos y estilos visuales |
+| Tailwind CSS | Diseño, modos y estilos visuales |
 | JavaScript | Lógica del temporizador, modos y contador |
 
 ---
